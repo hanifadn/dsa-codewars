@@ -13,7 +13,7 @@ A collection of my solutions to [Codewars](https://www.codewars.com/) challenges
 
 <!-- BEGIN GENERATED -->
 - **Unique katas:** 33
-- **Total solutions:** 93
+- **Total solutions:** 94
 - **Languages:** 16
 <!-- END GENERATED -->
 
@@ -33,7 +33,7 @@ _Regenerate with `python3 scripts/generate-docs.py`._
 | JavaScript | 26 | [languages/javascript](languages/javascript/README.md) |
 | Kotlin | 1 | [languages/kotlin](languages/kotlin/README.md) |
 | Lua | 3 | [languages/lua](languages/lua/README.md) |
-| PHP | 1 | [languages/php](languages/php/README.md) |
+| PHP | 2 | [languages/php](languages/php/README.md) |
 | Python | 21 | [languages/python](languages/python/README.md) |
 | Ruby | 2 | [languages/ruby](languages/ruby/README.md) |
 | Rust | 2 | [languages/rust](languages/rust/README.md) |

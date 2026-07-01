@@ -82,3 +82,4 @@ For `arr = [4, 6, 2, 1, 9, 63, -134, 566]`:
 | Dart | `int min/max(List<int>)` | `reduce` |
 | Java | `Optima.min/max(List<Integer>)` | `Collections.min/max` |
 | Lua | `kata.min/max(numbers)` | 1-based manual scan |
+| PHP | `minimum($arr)` / `maximum($arr)` | Builtins |

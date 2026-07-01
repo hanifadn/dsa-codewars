@@ -186,6 +186,10 @@
         "path": "languages/lua/8kyu/find-maximum-and-minimum-values-of-a-list.lua"
       },
       {
+        "language": "php",
+        "path": "languages/php/8kyu/find-maximum-and-minimum-values-of-a-list.php"
+      },
+      {
         "language": "python",
         "path": "languages/python/8kyu/find-maximum-and-minimum-values-of-a-list.py"
       }
