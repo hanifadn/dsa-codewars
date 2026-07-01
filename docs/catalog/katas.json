@@ -204,6 +204,10 @@
       {
         "language": "scala",
         "path": "languages/scala/8kyu/find-maximum-and-minimum-values-of-a-list.scala"
+      },
+      {
+        "language": "typescript",
+        "path": "languages/typescript/8kyu/find-maximum-and-minimum-values-of-a-list.ts"
       }
     ]
   },

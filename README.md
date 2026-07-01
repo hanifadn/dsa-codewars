@@ -13,7 +13,7 @@ A collection of my solutions to [Codewars](https://www.codewars.com/) challenges
 
 <!-- BEGIN GENERATED -->
 - **Unique katas:** 33
-- **Total solutions:** 97
+- **Total solutions:** 98
 - **Languages:** 16
 <!-- END GENERATED -->
 
@@ -38,7 +38,7 @@ _Regenerate with `python3 scripts/generate-docs.py`._
 | Ruby | 3 | [languages/ruby](languages/ruby/README.md) |
 | Rust | 3 | [languages/rust](languages/rust/README.md) |
 | Scala | 3 | [languages/scala](languages/scala/README.md) |
-| TypeScript | 2 | [languages/typescript](languages/typescript/README.md) |
+| TypeScript | 3 | [languages/typescript](languages/typescript/README.md) |
 
 ## Repository layout
 
