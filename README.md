@@ -13,7 +13,7 @@ A collection of my solutions to [Codewars](https://www.codewars.com/) challenges
 
 <!-- BEGIN GENERATED -->
 - **Unique katas:** 33
-- **Total solutions:** 87
+- **Total solutions:** 88
 - **Languages:** 16
 <!-- END GENERATED -->
 
@@ -23,7 +23,7 @@ _Regenerate with `python3 scripts/generate-docs.py`._
 
 | Language | Solutions | README |
 |----------|-----------|--------|
-| C | 2 | [languages/c](languages/c/README.md) |
+| C | 3 | [languages/c](languages/c/README.md) |
 | C# | 2 | [languages/csharp](languages/csharp/README.md) |
 | C++ | 2 | [languages/cpp](languages/cpp/README.md) |
 | Dart | 2 | [languages/dart](languages/dart/README.md) |

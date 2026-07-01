@@ -158,6 +158,10 @@
     "logic_doc": "docs/logic/8kyu/find-maximum-and-minimum-values-of-a-list.md",
     "solutions": [
       {
+        "language": "c",
+        "path": "languages/c/8kyu/find-maximum-and-minimum-values-of-a-list.c"
+      },
+      {
         "language": "javascript",
         "path": "languages/javascript/8kyu/find-maximum-and-minimum-values-of-a-list.js"
       },
