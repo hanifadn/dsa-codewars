@@ -162,6 +162,10 @@
         "path": "languages/c/8kyu/find-maximum-and-minimum-values-of-a-list.c"
       },
       {
+        "language": "cpp",
+        "path": "languages/cpp/8kyu/find-maximum-and-minimum-values-of-a-list.cpp"
+      },
+      {
         "language": "javascript",
         "path": "languages/javascript/8kyu/find-maximum-and-minimum-values-of-a-list.js"
       },
