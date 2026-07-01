@@ -80,3 +80,4 @@ For `arr = [4, 6, 2, 1, 9, 63, -134, 566]`:
 | C++ | `int min/max(std::vector<int>)` | `std::min_element` / `max_element` |
 | C# | `Kata.Min/Max(int[])` | LINQ |
 | Dart | `int min/max(List<int>)` | `reduce` |
+| Java | `Optima.min/max(List<Integer>)` | `Collections.min/max` |
