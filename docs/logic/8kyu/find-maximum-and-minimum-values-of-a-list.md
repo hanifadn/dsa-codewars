@@ -84,3 +84,4 @@ For `arr = [4, 6, 2, 1, 9, 63, -134, 566]`:
 | Lua | `kata.min/max(numbers)` | 1-based manual scan |
 | PHP | `minimum($arr)` / `maximum($arr)` | Builtins |
 | Ruby | `min/max(list)` | `list.min` / `list.max` |
+| Rust | `fn min/max(list: &[i32]) -> i32` | Iterator min/max |
