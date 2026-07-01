@@ -18,9 +18,15 @@
 
 using System.Linq;
 
-public static class Kata
+public class Kata
 {
-  public static int Min(int[] list) => list.Min();
+  public int Min(int[] list)
+  {
+    return list.Min();
+  }
 
-  public static int Max(int[] list) => list.Max();
+  public int Max(int[] list)
+  {
+    return list.Max();
+  }
 }

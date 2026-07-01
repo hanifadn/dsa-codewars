@@ -14,26 +14,14 @@
 -- - `[42, 54, 65, 87, 0]` → min = 0, max = 87
 -- - `[5]` → min = 5, max = 5
 
-local kata = {}
+local solution = {}
 
-function kata.min(numbers)
-  local smallest = numbers[1]
-  for i = 2, #numbers do
-    if numbers[i] < smallest then
-      smallest = numbers[i]
-    end
-  end
-  return smallest
+function solution.min(arr)
+  return math.min(table.unpack(arr))
 end
 
-function kata.max(numbers)
-  local largest = numbers[1]
-  for i = 2, #numbers do
-    if numbers[i] > largest then
-      largest = numbers[i]
-    end
-  end
-  return largest
+function solution.max(arr)
+  return math.max(table.unpack(arr))
 end
 
-return kata
+return solution

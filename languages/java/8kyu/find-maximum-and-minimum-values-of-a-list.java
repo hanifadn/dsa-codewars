@@ -16,17 +16,15 @@
  * - `[5]` → min = 5, max = 5
  */
 
-import java.util.Collections;
-import java.util.List;
+import java.util.Arrays;
 
-public class Optima {
+public class Kata {
 
-  public static int min(List<Integer> list) {
-    return Collections.min(list);
+  public int min(int[] list) {
+    return Arrays.stream(list).min().orElseThrow();
   }
 
-  public static int max(List<Integer> list) {
-    return Collections.max(list);
+  public int max(int[] list) {
+    return Arrays.stream(list).max().orElseThrow();
   }
-
 }

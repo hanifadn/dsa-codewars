@@ -16,6 +16,6 @@
  * - `[5]` → min = 5, max = 5
  */
 
-def min(xs: List[Int]): Int = xs.min
+def minimum(xs: List[Int]): Int = xs.min
 
-def max(xs: List[Int]): Int = xs.max
+def maximum(xs: List[Int]): Int = xs.max

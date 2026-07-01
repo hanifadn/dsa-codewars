@@ -14,10 +14,10 @@
 // - `[42, 54, 65, 87, 0]` → min = 0, max = 87
 // - `[5]` → min = 5, max = 5
 
-fn min(list: &[i32]) -> i32 {
+fn minimum(list: &[i32]) -> i32 {
     *list.iter().min().unwrap()
 }
 
-fn max(list: &[i32]) -> i32 {
+fn maximum(list: &[i32]) -> i32 {
     *list.iter().max().unwrap()
 }

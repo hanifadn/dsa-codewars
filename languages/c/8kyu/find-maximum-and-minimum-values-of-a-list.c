@@ -17,21 +17,17 @@
  */
 
 int min(int* array, int arrayLength) {
-  int smallest = array[0];
-  for (int i = 1; i < arrayLength; i++) {
-    if (array[i] < smallest) {
-      smallest = array[i];
-    }
+  int smallest = *array;
+  for (int* end = array + arrayLength; ++array < end;) {
+    if (*array < smallest) smallest = *array;
   }
   return smallest;
 }
 
 int max(int* array, int arrayLength) {
-  int largest = array[0];
-  for (int i = 1; i < arrayLength; i++) {
-    if (array[i] > largest) {
-      largest = array[i];
-    }
+  int largest = *array;
+  for (int* end = array + arrayLength; ++array < end;) {
+    if (*array > largest) largest = *array;
   }
   return largest;
 }

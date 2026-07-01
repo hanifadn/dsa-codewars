@@ -16,13 +16,21 @@
  * - `[5]` → min = 5, max = 5
  */
 
-#include <algorithm>
 #include <vector>
+using namespace std;
 
-int min(std::vector<int> list) {
-  return *std::min_element(list.begin(), list.end());
+int min(vector<int> list) {
+  int smallest = list[0];
+  for (size_t i = 1; i < list.size(); ++i) {
+    if (list[i] < smallest) smallest = list[i];
+  }
+  return smallest;
 }
 
-int max(std::vector<int> list) {
-  return *std::max_element(list.begin(), list.end());
+int max(vector<int> list) {
+  int largest = list[0];
+  for (size_t i = 1; i < list.size(); ++i) {
+    if (list[i] > largest) largest = list[i];
+  }
+  return largest;
 }
