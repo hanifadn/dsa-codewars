@@ -192,6 +192,10 @@
       {
         "language": "python",
         "path": "languages/python/8kyu/find-maximum-and-minimum-values-of-a-list.py"
+      },
+      {
+        "language": "ruby",
+        "path": "languages/ruby/8kyu/find-maximum-and-minimum-values-of-a-list.rb"
       }
     ]
   },
