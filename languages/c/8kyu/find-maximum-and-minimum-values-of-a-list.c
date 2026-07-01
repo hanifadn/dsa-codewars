@@ -16,11 +16,9 @@
  * - `[5]` → min = 5, max = 5
  */
 
-#include <stddef.h>
-
-int min(const int *array, size_t length) {
+int min(int* array, int arrayLength) {
   int smallest = array[0];
-  for (size_t i = 1; i < length; i++) {
+  for (int i = 1; i < arrayLength; i++) {
     if (array[i] < smallest) {
       smallest = array[i];
     }
@@ -28,9 +26,9 @@ int min(const int *array, size_t length) {
   return smallest;
 }
 
-int max(const int *array, size_t length) {
+int max(int* array, int arrayLength) {
   int largest = array[0];
-  for (size_t i = 1; i < length; i++) {
+  for (int i = 1; i < arrayLength; i++) {
     if (array[i] > largest) {
       largest = array[i];
     }

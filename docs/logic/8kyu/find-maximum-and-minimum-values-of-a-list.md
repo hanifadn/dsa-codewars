@@ -76,7 +76,7 @@ For `arr = [4, 6, 2, 1, 9, 63, -134, 566]`:
 |----------|-------------|-------|
 | JavaScript | `function min(list)` / `function max(list)` | `Math.min(...list)` / `Math.max(...list)` |
 | Python | `def minimum(arr)` / `def maximum(arr)` | Built-in `min(arr)` / `max(arr)` |
-| C | `int min(const int *array, size_t length)` / `int max(...)` | Manual scan |
+| C | `int min(int* array, int arrayLength)` / `int max(...)` | Manual scan |
 | C++ | `int min/max(std::vector<int>)` | `std::min_element` / `max_element` |
 | C# | `Kata.Min/Max(int[])` | LINQ |
 | Dart | `int min/max(List<int>)` | `reduce` |
