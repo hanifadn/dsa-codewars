@@ -170,6 +170,10 @@
         "path": "languages/cpp/8kyu/find-maximum-and-minimum-values-of-a-list.cpp"
       },
       {
+        "language": "dart",
+        "path": "languages/dart/8kyu/find-maximum-and-minimum-values-of-a-list.dart"
+      },
+      {
         "language": "javascript",
         "path": "languages/javascript/8kyu/find-maximum-and-minimum-values-of-a-list.js"
       },
