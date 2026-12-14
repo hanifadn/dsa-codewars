@@ -158,12 +158,56 @@
     "logic_doc": "docs/logic/8kyu/find-maximum-and-minimum-values-of-a-list.md",
     "solutions": [
       {
+        "language": "c",
+        "path": "languages/c/8kyu/find-maximum-and-minimum-values-of-a-list.c"
+      },
+      {
+        "language": "csharp",
+        "path": "languages/csharp/8kyu/find-maximum-and-minimum-values-of-a-list.cs"
+      },
+      {
+        "language": "cpp",
+        "path": "languages/cpp/8kyu/find-maximum-and-minimum-values-of-a-list.cpp"
+      },
+      {
+        "language": "dart",
+        "path": "languages/dart/8kyu/find-maximum-and-minimum-values-of-a-list.dart"
+      },
+      {
+        "language": "java",
+        "path": "languages/java/8kyu/find-maximum-and-minimum-values-of-a-list.java"
+      },
+      {
         "language": "javascript",
         "path": "languages/javascript/8kyu/find-maximum-and-minimum-values-of-a-list.js"
       },
       {
+        "language": "lua",
+        "path": "languages/lua/8kyu/find-maximum-and-minimum-values-of-a-list.lua"
+      },
+      {
+        "language": "php",
+        "path": "languages/php/8kyu/find-maximum-and-minimum-values-of-a-list.php"
+      },
+      {
         "language": "python",
         "path": "languages/python/8kyu/find-maximum-and-minimum-values-of-a-list.py"
+      },
+      {
+        "language": "ruby",
+        "path": "languages/ruby/8kyu/find-maximum-and-minimum-values-of-a-list.rb"
+      },
+      {
+        "language": "rust",
+        "path": "languages/rust/8kyu/find-maximum-and-minimum-values-of-a-list.rs"
+      },
+      {
+        "language": "scala",
+        "path": "languages/scala/8kyu/find-maximum-and-minimum-values-of-a-list.scala"
+      },
+      {
+        "language": "typescript",
+        "path": "languages/typescript/8kyu/find-maximum-and-minimum-values-of-a-list.ts"
       }
     ]
   },

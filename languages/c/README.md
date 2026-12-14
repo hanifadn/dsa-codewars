@@ -18,6 +18,7 @@ Kyu levels run from **8 kyu** (easiest) to **1 kyu** (hardest). See [conventions
 |----------|------|
 | Array plus array | [array-plus-array.c](8kyu/array-plus-array.c) |
 | Beginner - Lost Without a Map | [beginner-lost-without-a-map.c](8kyu/beginner-lost-without-a-map.c) |
+| Find Maximum and Minimum Values of a List | [find-maximum-and-minimum-values-of-a-list.c](8kyu/find-maximum-and-minimum-values-of-a-list.c) |
 <!-- END GENERATED -->
 
 ## License

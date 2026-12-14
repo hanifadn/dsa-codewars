@@ -76,3 +76,14 @@ For `arr = [4, 6, 2, 1, 9, 63, -134, 566]`:
 |----------|-------------|-------|
 | JavaScript | `function min(list)` / `function max(list)` | `Math.min(...list)` / `Math.max(...list)` |
 | Python | `def minimum(arr)` / `def maximum(arr)` | Built-in `min(arr)` / `max(arr)` |
+| C | `int min(int* array, int arrayLength)` / `int max(...)` | Manual scan |
+| C++ | `int min/max(vector<int> list)` | Manual scan |
+| C# | `Kata.Min/Max(int[] list)` | LINQ |
+| Dart | `int min/max(List<int>)` | `reduce` |
+| Java | `Kata.min/max(int[] list)` | `Arrays.stream(...).min/max().orElseThrow()` |
+| Lua | `solution.min/max(arr)` | `math.min/max(table.unpack(arr))` |
+| PHP | `minimum($arr)` / `maximum($arr)` | Builtins |
+| Ruby | `min/max(list)` | `list.min` / `list.max` |
+| Rust | `fn minimum/maximum(list: &[i32]) -> i32` | Iterator min/max |
+| Scala | `def minimum/maximum(xs: List[Int]): Int` | `.min` / `.max` |
+| TypeScript | `export function min/max(list: number[])` | `Math.min/max(...list)` |
